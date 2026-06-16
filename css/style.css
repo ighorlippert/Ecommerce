@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f7f5 !important;
+    color: #2d3732;
+}
+
+.navbar {
+    border-bottom: 3px solid #198754;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+    letter-spacing: 0.5px;
+    transition: transform 0.2s ease;
+}
+
+.navbar-brand:hover {
+    transform: scale(1.03);
+}
+
+#lista-produtos .card {
+    border-radius: 16px !important;
+    overflow: hidden;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    background: #ffffff;
+}
+
+#lista-produtos .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(25, 135, 84, 0.15) !important;
+}
+
+#lista-produtos .card img {
+    padding: 15px;
+    background-color: #fafafa;
+    transition: transform 0.5s ease;
+}
+
+#lista-produtos .card:hover img {
+    transform: scale(1.04);
+}
+
+.btn {
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.btn-success {
+    background-color: #198754 !important;
+    border-color: #198754 !important;
+}
+
+.btn-success:hover {
+    background-color: #146c43 !important;
+    border-color: #146c43 !important;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(25, 135, 84, 0.3);
+}
+
+#btn-add-produto {
+    background-color: #198754 !important;
+    border: none !important;
+    border-radius: 50% !important;
+    width: 60px;
+    height: 60px;
+    transition: all 0.3s ease !important;
+}
+
+#btn-add-produto:hover {
+    background-color: #146c43 !important;
+    transform: scale(1.1) rotate(90deg);
+    box-shadow: 0 6px 16px rgba(20, 108, 67, 0.4) !important;
+}
+
+.badge {
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.table {
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.table-dark {
+    --bs-table-bg: #212529 !important;
+}
+
+.form-control, .form-select {
+    border-radius: 10px;
+    padding: 12px;
+    border: 1px solid #ced4da;
+    transition: all 0.2s ease;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: #198754;
+    box-shadow: 0 0 0 0.25rem rgba(25, 135, 84, 0.25);
+}
+
+.product-sticky {
+    position: sticky;
+    top: 100px;
+}
+
+.quantity-selector {
+    max-width: 130px;
+}
+
+footer {
+    background-color: #1e2220 !important;
+    border-top: 4px solid #198754;
+    font-size: 0.9rem;
+    color: #a0aab0 !important;
+}
